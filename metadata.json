@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Studio Ritratti AI",
+  "description": "Un fotografo AI personale che trasforma selfie casual in ritratti professionali e permette modifiche creative tramite testo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
